@@ -60,7 +60,7 @@ const LoginForm = ({
         
         // Redirect to dashboard after 2 seconds
         setTimeout(() => {
-          window.location.href = '/dashboard';
+          window.location.href = '/admin';
         }, 2000);
       } else {
         setAlert({
