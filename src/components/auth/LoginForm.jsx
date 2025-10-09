@@ -62,7 +62,7 @@ const LoginForm = ({
         
         // Redirect to dashboard after 2 seconds
         setTimeout(() => {
-          navigate('/admin');
+          navigate('/dashboard');
         }, 2000);
       } else {
         setAlert({
