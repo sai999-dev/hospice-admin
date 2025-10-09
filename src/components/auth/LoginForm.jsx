@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { useNavigate } from 'react-router-dom';
 import { Eye, EyeOff, Mail, Lock, LogIn } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -9,6 +10,7 @@ import { jsx as _jsx, jsxs as _jsxs } from "react/jsx-runtime";
 const LoginForm = ({
   onModeChange
 }) => {
+  const navigate = useNavigate();
   const [formData, setFormData] = useState({
     email: '',
     password: ''
@@ -60,7 +62,7 @@ const LoginForm = ({
         
         // Redirect to dashboard after 2 seconds
         setTimeout(() => {
-          window.location.href = '/admin';
+          navigate('/admin');
         }, 2000);
       } else {
         setAlert({
